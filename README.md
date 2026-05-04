@@ -1,1 +1,1 @@
-# UTS-Data-Mining-Wine-Quality
+# UTS-DataMining-WineQuality
